@@ -1,6 +1,6 @@
 ### Hello, Ciao, Coucou!
 
-This is **Shuoh** or **wang2**. 
+This is **Shuoh**. 
 
 I have over **10 years of experience** as a **Product Manager** in the **online advertising** and **e-commerce** industries,
 
